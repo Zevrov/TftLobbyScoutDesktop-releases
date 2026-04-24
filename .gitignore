@@ -1,0 +1,15 @@
+# This repo is a release host, not a source tree. Binaries should live
+# as release assets (attached via `gh release create`) not committed to
+# main, because Git has a 100MB-per-file hard push limit and the Setup.exe
+# is already over that. If a .exe or .nupkg ends up here by accident,
+# this keeps it out of commits.
+*.exe
+*.nupkg
+*.msi
+*.dmg
+*.deb
+*.rpm
+*.AppImage
+*.zip
+
+# Nothing else to ignore; no node_modules or build outputs in this repo.
